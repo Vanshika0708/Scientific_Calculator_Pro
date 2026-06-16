@@ -1,0 +1,35 @@
+manifest.json
+Purpose: Makes the calculator installable as a Progressive Web App (PWA).
+What it does:
+ - Defines the app name.
+ - Specifies the start page.
+ - Controls how the app appears when installed.
+ - Sets theme colors and display mode.
+Think of it as: The app's identity card.
+
+
+sw.js (Service Worker)
+Purpose: Enables offline functionality.
+What it does:
+ - Caches files so the calculator works without an internet connection.
+ - Improves loading speed.
+ - Supports PWA installation.
+Think of it as: A local assistant that stores app files on the user's device.
+
+
+
+README.md
+Purpose: Documentation for developers and recruiters.
+What it does:
+ - Explains project features.
+ - Provides setup instructions.
+ - Describes deployment steps.
+ - Highlights technologies used.
+Think of it as: The user manual for your project.
+
+
+To Run the project:
+    open extensions (Ctrl+Shift+x)
+    Search and download "Live Server"
+    Now right click inside Index.html file and select "Open with Live Server"
+    

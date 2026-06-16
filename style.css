@@ -1,0 +1,21 @@
+/*
+Purpose: Controls the appearance of the calculator.
+What it does:
+  - Creates the glassmorphism effect.
+  - Defines dark and light themes.
+  - Styles buttons, display, history section, and animations.
+  - Makes the calculator responsive on mobile devices.
+
+Think of it as: The clothing and design of the application.
+*/
+body{margin:0;font-family:Arial;background:#08142d;color:#fff;padding:20px}
+body.light{background:#f3f4f6;color:#111}
+.container{max-width:800px;margin:auto;background:rgba(255,255,255,.08);backdrop-filter:blur(15px);padding:20px;border-radius:20px}
+.header,.toolbar{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#display{width:100%;height:80px;font-size:2rem;margin:15px 0;text-align:right;border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+button{height:50px;border:none;border-radius:10px;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px)}
+.equal{grid-column:span 4;background:#10b981;color:white}
+#history{max-height:180px;overflow:auto}
+@media(max-width:600px){.grid{grid-template-columns:repeat(4,1fr)}}
