@@ -6,9 +6,9 @@ Scientific Calculator Pro
 
 Live Demo: 
     Add your deployment link here:
-    https://your-project-url.netlify.app
-    or
-    https://yourusername.github.io/scientific-calculator-pro/
+    https://your-project-url.netlify.app <br>
+    or<br>
+    https://yourusername.github.io/scientific-calculator-pro/<br>
 
 Features:
     Basic Calculator Operations
