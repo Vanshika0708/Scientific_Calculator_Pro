@@ -11,76 +11,76 @@ Live Demo:
     https://yourusername.github.io/scientific-calculator-pro/<br>
 
 Features:
-    Basic Calculator Operations
-            Addition (+)
-            Subtraction (-)
-            Multiplication (×)
-            Division (÷)
-            Percentage (%)
-            Decimal Calculations
-    Scientific Functions
-            sin(x)
-            cos(x)
-            tan(x)
-            Square Root √
-            Logarithm log(x)
-            Pi (π)
-            Euler's Number (e)
-    Advanced Features
-        Memory Functions
-            M+ (Memory Add)
-            M- (Memory Subtract)
-            MR (Memory Recall)
-            MC (Memory Clear)
-        Power Operations
-            x²
-            xʸ
-        Factorial
-            n!
-        Degree/Radian Toggle
-            Switch between:
-                Degree Mode
-                Radian Mode
+    Basic Calculator Operations<br>
+            Addition (+)<br>
+            Subtraction (-)<br>
+            Multiplication (×)<br>
+            Division (÷)<br>
+            Percentage (%)<br>
+            Decimal Calculations<br>
+    Scientific Functions<br>
+            sin(x)<br>
+            cos(x)<br>
+            tan(x)<br>
+            Square Root √ <br>
+            Logarithm log(x) <br>
+            Pi (π) <br>
+            Euler's Number (e) <br>
+    Advanced Features<br>
+        Memory Functions<br>
+            M+ (Memory Add)<br>
+            M- (Memory Subtract)<br>
+            MR (Memory Recall)<br>
+            MC (Memory Clear)<br>
+        Power Operations<br>
+            x²<br>
+            xʸ<br>
+        Factorial<br>
+            n!<br>
+        Degree/Radian Toggle<br>
+            Switch between:<br>
+                Degree Mode<br>
+                Radian Mode<br>
 
 User Experience Features:
-    Theme Switcher
-        Dark Mode
-        Light Mode
-    Keyboard Shortcuts
+    Theme Switcher<br>
+        Dark Mode<br>
+        Light Mode<br>
+    Keyboard Shortcuts<br>
         Supports:
-            Key ->	Action
-            0-9 ->	Number Input
-            + - * / ->	Operators
-            Enter	-> Calculate
-            Backspace ->	Delete
-            Esc	-> Clear
+            Key ->	Action<br>
+            0-9 ->	Number Input<br>
+            + - * / ->	Operators<br>
+            Enter	-> Calculate<br>
+            Backspace ->	Delete<br>
+            Esc	-> Clear<br>
 
-History Management
-    Stores previous calculations
-    Persistent Local Storage
-    Clear History Button
-    Export History
+History Management<br>
+    Stores previous calculations<br>
+    Persistent Local Storage<br>
+    Clear History Button<br>
+    Export History<br>
 
-Copy Result
-    Copy the current result directly to the clipboard.
+Copy Result<br>
+    Copy the current result directly to the clipboard.<br>
 
-Export Functionality
-    Export calculation history as: TXT File
+Export Functionality<br>
+    Export calculation history as: TXT File<br>
 
 Sound Effects
-    Enable or disable calculator button sounds.
+    Enable or disable calculator button sounds.<br>
 
 
-Technologies Used
-    Frontend
-        HTML5
-        CSS3
-        JavaScript (ES6)
-    Browser APIs
-        Local Storage API
-        Clipboard API
-        Service Workers
-        Web App Manifest
+Technologies Used<br>
+    Frontend<br>
+        HTML5<br>
+        CSS3<br>
+        JavaScript (ES6)<br>
+    Browser APIs<br>
+        Local Storage API<br>
+        Clipboard API<br>
+        Service Workers<br>
+        Web App Manifest<br>
 
 Project Structure
     Scientific-Calculator-Pro/
@@ -98,13 +98,13 @@ Project Structure
     │
     └── assets/
 
-Future Enhancements
-    Graph Plotting
-    Unit Converter
-    Currency Converter
-    Matrix Calculator
-    Complex Number Support
-    Scientific Notation
-    Voice Input
-    Calculation Themes
-    Multi-language Support
+Future Enhancements<br>
+    Graph Plotting<br>
+    Unit Converter<br>
+    Currency Converter<br>
+    Matrix Calculator<br>
+    Complex Number Support<br>
+    Scientific Notation<br>
+    Voice Input<br>
+    Calculation Themes<br>
+    Multi-language Support<br>
